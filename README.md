@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **dotnet, react**
 
-- 💬 Ask me about **Javascript and C#**
+- 💬 Ask me about **Javascript, C#, and python**
 
 - 📫 How to reach me **ajones101101@gmail.com**
 
